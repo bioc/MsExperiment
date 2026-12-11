@@ -1,3 +1,12 @@
+# MsExperiment 1.16
+
+## Changes in 1.16.1
+
+- Add `setBackendSpectra()` function to change the backend of the
+  `MsExperiment`'s `Spectra` object.
+- Add `applyProcessingSpectra()` function to call `applyProcessin()` on the
+  `MsExperiment`'s `Spectra`.
+
 # MsExperiment 1.13
 
 ## Changes in 1.13.1
