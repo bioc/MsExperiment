@@ -6,6 +6,7 @@ export("qdata<-")
 export("sampleData<-")
 export(MsExperiment)
 export(MsExperimentFiles)
+export(applyProcessingSpectra)
 export(dbWriteSampleData)
 export(existMsExperimentFiles)
 export(experimentFiles)
@@ -14,6 +15,7 @@ export(otherData)
 export(qdata)
 export(readMsExperiment)
 export(sampleData)
+export(setBackendSpectra)
 export(spectraSampleIndex)
 exportClasses(MsExperiment)
 exportClasses(MsExperimentFiles)
@@ -30,28 +32,36 @@ importClassesFrom(S4Vectors,List)
 importClassesFrom(S4Vectors,SimpleList)
 importClassesFrom(Spectra,Spectra)
 importClassesFrom(SummarizedExperiment,SummarizedExperiment)
-importFrom(DBI,dbDisconnect)
-importFrom(DBI,dbExistsTable)
-importFrom(DBI,dbGetQuery)
-importFrom(DBI,dbListTables)
-importFrom(DBI,dbRemoveTable)
-importFrom(DBI,dbWriteTable)
-importFrom(IRanges,CharacterList)
-importFrom(IRanges,LogicalList)
+importFrom(DBI,
+  dbDisconnect,
+  dbExistsTable,
+  dbGetQuery,
+  dbListTables,
+  dbRemoveTable,
+  dbWriteTable
+)
+importFrom(IRanges,
+  CharacterList,
+  LogicalList
+)
 importFrom(ProtGenerics,spectra)
-importFrom(S4Vectors,DataFrame)
-importFrom(S4Vectors,List)
-importFrom(S4Vectors,findMatches)
-importFrom(S4Vectors,from)
-importFrom(S4Vectors,to)
+importFrom(S4Vectors,
+  DataFrame,
+  List,
+  findMatches,
+  from,
+  to
+)
 importFrom(Spectra,msLevel)
-importFrom(methods,"slot<-")
-importFrom(methods,as)
-importFrom(methods,callNextMethod)
-importFrom(methods,new)
-importFrom(methods,slot)
-importFrom(methods,slotNames)
-importFrom(methods,validObject)
+importFrom(methods,
+  "slot<-",
+  as,
+  callNextMethod,
+  new,
+  slot,
+  slotNames,
+  validObject
+)
 importMethodsFrom(BiocGenerics,dbconn)
 importMethodsFrom(ProtGenerics,"spectra<-")
 importMethodsFrom(ProtGenerics,filterSpectra)
@@ -60,7 +70,9 @@ importMethodsFrom(S4Vectors,"metadata<-")
 importMethodsFrom(S4Vectors,mcols)
 importMethodsFrom(S4Vectors,metadata)
 importMethodsFrom(Spectra,Spectra)
+importMethodsFrom(Spectra,applyProcessing)
 importMethodsFrom(Spectra,peaksVariables)
 importMethodsFrom(Spectra,selectSpectraVariables)
+importMethodsFrom(Spectra,setBackend)
 importMethodsFrom(Spectra,spectraVariables)
 importMethodsFrom(methods,show)
